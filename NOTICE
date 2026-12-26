@@ -1,0 +1,16 @@
+multilingual-e5-small-Q8_0.gguf
+
+Source checkpoint: intfloat/multilingual-e5-small at 614241f622f53c4eeff9890bdc4f31cfecc418b3
+https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3
+
+Original E5 work by Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang,
+Rangan Majumder, and Furu Wei, described in Multilingual E5 Text Embeddings:
+A Technical Report (arXiv:2402.05672).
+
+The publisher declares the checkpoint MIT licensed. The upstream UniLM project
+license and copyright notice are included as LICENSE, from:
+https://github.com/microsoft/unilm/blob/0e31c7c09737df491e7ff74ded19614b884c52b4/LICENSE
+
+This GGUF was produced by the MineKnowledge project with llama.cpp b12925
+(58bd04a058809625c626f84ca2b0158481fa8006), with a Unigram vocabulary
+export preserving the original tokenizer IDs and a Q8_0 quantization.
